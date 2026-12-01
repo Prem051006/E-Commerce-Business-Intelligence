@@ -1,0 +1,11 @@
+# Keep local environments and generated artifacts out of Git
+.venv/
+__pycache__/
+*.py[cod]
+.streamlit/secrets.toml
+.env
+
+# The raw Olist download and rebuildable database are not needed in source control
+/data/raw/
+/sql/ecommerce.db
+/data/cleaned/geolocation.csv
