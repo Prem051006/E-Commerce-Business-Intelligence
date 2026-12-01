@@ -48,7 +48,7 @@ Extract the source CSVs into `data/raw/` using their original filenames:
 - `olist_sellers_dataset.csv`
 - `product_category_name_translation.csv`
 
-The prepared files are included to make the dashboard usable after cloning. Raw files and the generated SQLite database are excluded from Git to keep the repository lean. For a fresh data build, run the steps below.
+The cleaned files required by the dashboard are included in `data/cleaned/`. The larger derived `geolocation.csv` is omitted because the dashboard does not use it; the cleaning script can regenerate it from the source geolocation table if needed. Raw source files and the generated SQLite database are excluded from Git to keep the repository lean. For a fresh data build, run the steps below.
 
 ## Setup
 
